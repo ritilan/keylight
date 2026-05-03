@@ -8,6 +8,8 @@ No browser, no container — just a lightweight standalone GUI that sits on your
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![GTK](https://img.shields.io/badge/GTK-4%20%2F%20Libadwaita-green)
 
+![Key Light Control screenshot](screenshot.png)
+
 ## Features
 
 - Auto-discovers Key Light Air devices via mDNS and subnet scan
