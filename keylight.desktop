@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Key Light Control
+Comment=Control Elgato Key Light Air devices
+Exec=python3 /home/ritilan/keylight/keylight.py
+Icon=video-display-symbolic
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupWMClass=keylight
